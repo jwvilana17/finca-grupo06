@@ -1,0 +1,17 @@
+EJEMPLO — archivo de referencia; no cuenta como aporte personal hasta que un integrante revise,
+confirme y publique su propia prueba desde su cuenta GitHub.
+
+Paquete:
+package ec.edu.uagraria.finca;
+
+Ejemplo de método de prueba:
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
+
+class ParcelaApellidoTest {
+    @Test
+    void mediaHectareaSonCincoMilMetros() {
+        Parcela parcela = new Parcela("P-10", 0.5);
+        assertEquals(5_000.0, parcela.areaEnMetrosCuadrados(), 0.001);
+    }
+}
