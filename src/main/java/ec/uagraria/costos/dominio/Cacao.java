@@ -1,5 +1,5 @@
 
-package ec.uagraria.costos;
+package ec.uagraria.costos.dominio;
 
 public record Cacao(String variedad, boolean organico)
         implements Cultivo {

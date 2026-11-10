@@ -1,6 +1,10 @@
 
 package ec.uagraria.costos;
 
+import ec.uagraria.costos.dominio.Banano;
+import ec.uagraria.costos.dominio.Insumo;
+import ec.uagraria.costos.dominio.Lote;
+import ec.uagraria.costos.reglas.Estrategias;
 import org.junit.jupiter.api.Test;
 import java.util.List;
 

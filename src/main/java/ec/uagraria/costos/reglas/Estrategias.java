@@ -1,5 +1,7 @@
 
-package ec.uagraria.costos;
+package ec.uagraria.costos.reglas;
+
+import ec.uagraria.costos.dominio.Insumo;
 
 public final class Estrategias {
 

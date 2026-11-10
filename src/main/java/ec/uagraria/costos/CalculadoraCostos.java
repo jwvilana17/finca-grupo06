@@ -2,6 +2,9 @@
 
 package ec.uagraria.costos;
 
+import ec.uagraria.costos.dominio.Lote;
+import ec.uagraria.costos.reglas.EstrategiaCosto;
+
 import java.util.Optional;
 
 public class CalculadoraCostos {

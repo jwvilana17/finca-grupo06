@@ -1,6 +1,12 @@
 
 package ec.uagraria.costos;
 
+import ec.uagraria.costos.dominio.Banano;
+import ec.uagraria.costos.dominio.Cacao;
+import ec.uagraria.costos.dominio.Insumo;
+import ec.uagraria.costos.dominio.Lote;
+import ec.uagraria.costos.reglas.Estrategias;
+
 import java.util.List;
 
 public class Main {
