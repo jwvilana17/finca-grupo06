@@ -60,3 +60,14 @@ de apoyo y consulta para el desarrollo del ejercicio.
 ## Estado
 Actividad de programación completada.
 
+
+## Solicitud de revisión
+
+- Verificar el funcionamiento del pipeline Streams API.
+- Comprobar la agrupación de cosechas por provincia.
+- Validar el ordenamiento descendente.
+- Comprobar el total de producción de 18000 kg.
+
+Estado: pendiente de revisión grupal.
+
+
