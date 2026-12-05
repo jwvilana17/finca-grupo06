@@ -6,24 +6,57 @@ Juan Wladimir Vilaña Chungandro
 ## Grupo
 06
 
-## Responsabilidad
-Implementación del pipeline TallerStreams.java
+## Usuario de GitHub
+jwvilana17
 
-## Actividades asignadas
-1. Explicar groupingBy y summingDouble.
-2. Documentar la implementación del pipeline y su ordenamiento.
-3. Adjuntar la evidencia de la ejecución realizada.
+## Responsabilidad
+Implementación del pipeline Streams API para calcular
+el total de kilogramos cosechados por provincia.
+
+## Objetivo
+Desarrollar un programa en Java que agrupe las cosechas
+por provincia, sume sus kilogramos y presente los
+resultados ordenados de mayor a menor.
 
 ## Desarrollo de la actividad
-Pendiente de completar por el integrante.
 
-## Evidencia
-Subir una captura propia como evidencia.png a esta carpeta y agregar aquí su enlace: `[Ver evidencia](evidencia.png)`.
+1. Se creó el paquete tallergrupal en IntelliJ IDEA.
+2. Se creó la clase TallerStreams.java.
+3. Se utilizaron las clases Cosecha y DatosCosechas.
+4. Se implementó Collectors.groupingBy() para agrupar
+   las cosechas por provincia.
+5. Se utilizó Collectors.summingDouble() para sumar
+   los kilogramos de cada provincia.
+6. Se aplicó sorted() y reversed() para ordenar los
+   resultados de mayor a menor.
+7. Se ejecutó el programa y se comprobó su funcionamiento.
+
+## Resultados obtenidos
+
+| Provincia | Total de kg |
+|-----------|------------:|
+| Los Ríos  | 7700 |
+| El Oro    | 5000 |
+| Guayas    | 3800 |
+| Manabí    | 1500 |
+| TOTAL     | 18000 |
+
+## Evidencia de ejecución
+
+![Ejecución de TallerStreams](evidencia_juan.png)
+
+## Conclusión individual
+
+La implementación del pipeline permitió agrupar
+las cosechas por provincia y calcular sus totales
+mediante la API Stream de Java. El programa presentó
+los resultados en orden descendente y se ejecutó
+correctamente, obteniendo una producción total
+de 18000 kg.
+
+Se utilizó inteligencia artificial como herramienta
+de apoyo y consulta para el desarrollo del ejercicio.
 
 ## Estado
-Pendiente. Actualizar cuando se realice la actividad.
+Actividad de programación completada.
 
-## Commit sugerido
-`docs: documentar pipeline - Juan`
-
-Realizar el aporte desde la cuenta personal de GitHub. No registrar actividades que no se hayan realizado.
